@@ -1,0 +1,8 @@
+services:
+  studycoach:
+    build: .
+    ports:
+      - "8090:8090"
+    environment:
+      - API_KEY=dev-key
+      - RATE_LIMIT_PER_MINUTE=90
